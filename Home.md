@@ -3,4 +3,4 @@
 * [The basic `dr` workflow](dr-workflow)
 * [Setting up `dr` locally for debugging your packages](local-workflow)
 
-![Example of using dr](images/dr-example.png)
+![Example of using dr](http://linuxwell.com/assets/images/posts/tco-example.png)
