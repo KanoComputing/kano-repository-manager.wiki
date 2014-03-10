@@ -4,8 +4,8 @@
 * [Setting up `dr` locally for debugging your packages](Setting-up-local-repo-for-debugging)
 
 More specific guides and manuals:
-* [Suites and codenames]
-* [`dr` repository structure]
-* [Fixing broken source history]
+* [Suites and codenames]()
+* [`dr` repository structure]()
+* [Fixing broken source history]()
 
 ![Example of using dr](http://linuxwell.com/assets/images/posts/tco-example.png)
