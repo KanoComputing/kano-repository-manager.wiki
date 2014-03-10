@@ -3,4 +3,4 @@
 * [The basic `dr` workflow](dr-workflow)
 * [Setting up `dr` locally for debugging your packages](local-workflow)
 
-![Example of using dr](https://raw.github.com/wiki/KanoComputing/kano-package-system/images/dr-example.png)
+![Example of using dr](images/dr-example.png)
