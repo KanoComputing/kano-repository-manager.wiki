@@ -61,11 +61,20 @@ the package will be built from that branch instead. This can be
 particularly useful for testing your changes in **unstable**, before
 merging them into `master`. 
 
-## Pushing it to different suites
+## Pushing packages around
 
-* experimental stuff to unstable
-* normally to testing
-* if you're feeling adventurous, go for stable
+Now that a package has been built, it is time to make it available to
+users. This is done by pushing a **build** into a **suite**. And that's
+exactly what the following command is for:
+
+```
+dr push kano-settings -v 1.1-1.20140506 -s testing
+```
+
+Both of the parameters, `-v | --version` and `-s | --suite`, are optional.
+If you leave out the first one, `dr` will use the **latest build**
+available, and if you don't use the second one, it will push to
+**testing** by default.
 
 ## Inspection!
 
