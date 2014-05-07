@@ -37,12 +37,29 @@ dr add --git https://github.com/KanoComputing/kano-settings
 
 **dr** is clever enough to determine all the information it needs about the
 package automatically from the sources, so you don't need to do anything
-else.
+else. By default, it will take the code off `master`. In case you use a
+different branch as the default one, you need to specify it by passing
+the `-b <branch-name>` option to `dr add`.
 
 ## Building a package
 
-* from the default branch
-* topic branches
+Now when the package has been added, we need to build it. This can be done
+very easily using the `dr build <package-name>` command:
+
+![Building a package](http://linuxwell.com/assets/images/posts/dr-build.png)
+
+**dr** will switch to an isolated build environment and install all the
+build dependencies requested by the package. Then it will proceed to
+building it using the `debuild` command. Depending on how many dependencies
+your package has, this process should take around 2 to 5 minutes.
+
+Running a build like this without any other arguments will build the code
+from the `master` branch. But most of the development usually happens
+outside of `master` in small feature branches, right? Well, in that case
+you can add the `-b <branch-name>` option to the `dr build` command and
+the package will be built from that branch instead. This can be
+particularly useful for testing your changes in **unstable**, before
+merging them into `master`. 
 
 ## Pushing it to different suites
 
