@@ -26,11 +26,12 @@ on your internet connection.
 ## Making your repo public
 
 Unfortunately, `dr` currently won't help you in any way with hosting the
-repo. You'll need to set up a web server and make the `archive/` subdirectory,
-in our case its `~/example/archive`, public. We recommend using **nginx**
-or a similar simple web server.
+repo. You'll need to set up a web server and make the `archive/` subdirectory
+public. In our case its `~/example/archive`. **Please make sure you don't
+include any other parts of the repo! Doing that will reveal sensitive
+information that are not ment to be public.**
 
-However, the feature is in our backlog
+However, there is a `serve` feature is in our backlog
 [#28](https://github.com/KanoComputing/kano-package-system/issues/28).
 
 ## Configuration
