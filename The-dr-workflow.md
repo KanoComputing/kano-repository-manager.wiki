@@ -119,6 +119,24 @@ type yourself into a carpal tunnel syndrome. Just use `dr l p|s|v`.
 
 ## Removing builds and packages
 
+From time to time, you might want to remove a broken build or a package that
+was deprecated. There are two commands to aid you in this quest.
+
+The following will delete a single build:
+```
+dr rmbuild kano-settings 1.1-1.20140507build1
+```
+
+And when you grow sick of the whole package and you decide to
+get rid of it for good, do the follwing:
+
+```
+dr rm kano-settings
+```
+
+Be warned, that the rm command will **really** remove everything
+and you won't be able to reverse its effect.
+
 ## Daily suite rebuilds
 
 * the update command
