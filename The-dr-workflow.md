@@ -78,6 +78,11 @@ available, and if you don't use the second one, it will push to
 
 ## Inspection!
 
+![Showing all the packages](http://linuxwell.com/assets/images/posts/dr-l-p.png)
+![Show packages in a suite](http://linuxwell.com/assets/images/posts/dr-l-s.png)
+![Show build of a package](http://linuxwell.com/assets/images/posts/dr-l-v.png)
+
+
 * inspecting the repository
 * listing builds
 * what version is in which suite
