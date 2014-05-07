@@ -7,6 +7,6 @@
 More specific guides and manuals:
 * [`dr` repository structure](dr-repository-structure)
 * [Fixing broken source history](fixing-broken-source-history)
-* [How to contribute](How-to-contribute)
+* [How to contribute?](How-to-contribute)
 
 ![Example of using dr](http://linuxwell.com/assets/images/posts/tco-example.png)
