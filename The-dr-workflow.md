@@ -128,20 +128,43 @@ dr rmbuild kano-settings 1.1-1.20140507build1
 ```
 
 And when you grow sick of the whole package and you decide to
-get rid of it for good, do the follwing:
+get rid of it for good, do the following command. Be warned,
+that the `rm` command will **really** remove everything
+and you won't be able to reverse its effect.
 
 ```
 dr rm kano-settings
 ```
 
-Be warned, that the rm command will **really** remove everything
-and you won't be able to reverse its effect.
-
 ## Daily suite rebuilds
 
-* the update command
-* rebuild happends only if necessary
+There might be times in your development cylcle, when you would like
+to rebuild all the packages that have been changed. For example
+here at **Kano** we do this every night to make sure all our packages
+are up-to-date when we start working in the morning. For this, we
+added the `dr update` command.
+
+```
+dr update <suite>
+```
+
+The above command will go through the whole suite package-by-package,
+check whether any of them were updated and rebuild them if necessary.
+In case you omit the suite name, the **testing** suite will be updated
+by defualt.
 
 ## Releasing the dragon
 
-* releasing all the packages from testing to stable
+And as soon as you're happy with the state of the packages in the
+**testing** suite, you will probably like to push them to **stable**
+and announce a new release. That is exactly what the `dr release`
+command is for. Typing the following will take **all** the packages
+from **testing** and push them to **stable**:
+
+```
+dr release
+```
+
+Again, be advised that currently, there is no automatic way of going
+back as soon as you push a new release out, please back up your
+repo directory regularly!
