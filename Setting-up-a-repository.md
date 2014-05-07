@@ -23,6 +23,16 @@ on your internet connection.
 
 ![Creating a repo with dr](http://linuxwell.com/assets/images/posts/dr-init.png)
 
+## Making your repo public
+
+Unfortunately, `dr` currently won't help you in any way with hosting the
+repo. You'll need to set up a web server and make the `archive/` subdirectory,
+in our case its `~/example/archive`, public. We recommend using **nginx**
+or a similar simple web server.
+
+However, the feature is in our backlog
+[#28](https://github.com/KanoComputing/kano-package-system/issues/28).
+
 ## Configuration
 
 As there can be several repositories present on a single system (you can run
