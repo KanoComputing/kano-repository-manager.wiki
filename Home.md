@@ -2,7 +2,7 @@
 
 * [Installation](Installation)
 * [Setting up a repository](Setting-up-a-repository)
-* [The basic `dr` workflow](The-basic-dr-workflow)
+* [The basic `dr` workflow](The-dr-workflow)
 
 More specific guides and manuals:
 * [Suites and codenames]()
