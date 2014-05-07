@@ -6,12 +6,38 @@ The input of `dr` is *code*. It takes the **source packages** that are managed i
 
 The important bit here is that you can build your packages directly from your codebase and deploy them with just a single command, and your users will receive the update. `dr` takes care of the whole process automatically. From pulling the changes, preparing the build environment, installing the dependencies, building, signing, and pushing the packages.
 
-The following sections will explain the different tasks you might want to use`dr` for.
+The following sections will explain the different tasks you might want to use `dr` for.
 
 ## Adding a package to dr
 
-* A source package managed in git
-* A prebuilt deb file
+When your [repo is up and running](Setting-up-a-repository), the next step is
+to add a few packages to it. Here, you have two options; you can either add
+a **pre-built deb files** directly, or use **source packages** hosted in git
+repositories and let `dr` do the work for you.
+
+To add a pre-build package run the following command:
+
+```bash
+dr add --deb path/to/the/package_1.0-35_all.deb
+```
+
+This is useful in case you would like to host a few packages that you manage
+in a different way or you didn't build them yourself. However, the full power
+of `dr` is not unleashed until you add a source package, so that it can build
+and manage it for you. To add a source package, point `dr` to the **git
+repository** in which you manage your project's sources. Git is what we use at
+Kano, and it is the only supported SCM at the moment. Use the following command
+to add a package:
+
+```bash
+dr add --git https://github.com/KanoComputing/kano-settings
+```
+
+![Adding a source package](http://linuxwell.com/assets/images/posts/dr-add.png)
+
+**dr** is clever enough to determine all the information it needs about the
+package automatically from the sources, so you don't need to do anything
+else.
 
 ## Building a package
 
