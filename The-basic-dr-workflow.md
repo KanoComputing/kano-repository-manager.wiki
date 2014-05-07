@@ -6,7 +6,7 @@ The input of `dr` is *code*. It takes the **source packages** that are managed i
 
 The important bit here is that you can build your packages directly from your codebase and deploy them with just a single command, and your users will receive the update. `dr` takes care of the whole process automatically. From pulling the changes, preparing the build environment, installing the dependencies, building, signing, and pushing the packages.
 
-The following sections will explain the different tasks you might want to use **dr** for.
+The following sections will explain the different tasks you might want to use`dr` for.
 
 ## Adding a package to dr
 
