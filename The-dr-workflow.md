@@ -76,16 +76,48 @@ If you leave out the first one, `dr` will use the **latest build**
 available, and if you don't use the second one, it will push to
 **testing** by default.
 
+Now if you're wondering what to do if something goes wrong, there is
+a command `dr unpush <package> <suite>` that does exactly the opposite,
+i.e., it will remove a package from a suite.
+
 ## Inspection!
 
+You can also query and inspect the contents of your repository with the
+`dr list` command. In fact, here are multiple flavours of it.
+
+To display all the packages that are currently managed by the repository,
+you can type the following:
+
+```
+dr list packages 
+```
+
 ![Showing all the packages](http://linuxwell.com/assets/images/posts/dr-l-p.png)
+
+That is useful, but it doesn't contain that much information, does it? Well,
+you can also list packages that are just in a single suite. The following
+will show all the packages from **testing**:
+
+```
+dr list suite testing
+```
+
 ![Show packages in a suite](http://linuxwell.com/assets/images/posts/dr-l-s.png)
+
+This will give you the exact information about which packages are you shipping
+with which OS branch. And finally, you can also display information about all
+the package builds that are in the system:
+
+```
+dr list versions kano-settings
+```
+
 ![Show build of a package](http://linuxwell.com/assets/images/posts/dr-l-v.png)
 
+Note that it is possible to abbreviate the list commands so you don't have to
+type yourself into a carpal tunnel syndrome. Just use `dr l p|s|v`.
 
-* inspecting the repository
-* listing builds
-* what version is in which suite
+## Removing builds and packages
 
 ## Daily suite rebuilds
 
