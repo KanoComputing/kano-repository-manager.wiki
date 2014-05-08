@@ -153,7 +153,7 @@ check whether any of them were updated and rebuild them if necessary.
 In case you omit the suite name, the **testing** suite will be updated
 by defualt.
 
-## Releasing the dragon
+## Releasing (the dragon)
 
 And as soon as you're happy with the state of the packages in the
 **testing** suite, you will probably like to push them to **stable**
