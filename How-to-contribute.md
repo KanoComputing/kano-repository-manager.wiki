@@ -9,7 +9,7 @@ start working on, please take a look at the
 [issues list](https://github.com/KanoComputing/kano-package-system/issues)
 for this repository.
 
-Here are the things we would most like to see fixed: 
+Here are the things we would like to see fixed the most: 
 * Clean up old builds [#27](https://github.com/KanoComputing/kano-package-system/issues/27)
 * Add checks for dependencies [#21](https://github.com/KanoComputing/kano-package-system/issues/21)
 * Building the same package more than 10 times a day breaks the versioning [#18](https://github.com/KanoComputing/kano-package-system/issues/18)
