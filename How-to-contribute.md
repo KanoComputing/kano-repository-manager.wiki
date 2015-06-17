@@ -2,7 +2,7 @@
 * Send us an email to `dev@kano.me` with your feedback, ideas or suggestions.
 * Visit our forum: http://talk.kano.me/
 
-### TODO: improvements and new features that can be added
+### What to work on?
 If you like `dr` and are looking for ideas or a project to
 start working on, please take a look at the
 [issues list](https://github.com/KanoComputing/kano-package-system/issues)
