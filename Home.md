@@ -5,8 +5,8 @@
 * [The `dr` workflow](The-dr-workflow)
 
 More specific guides and manuals:
-* [`dr` repository structure](dr-repository-structure)
-* [Fixing broken source history](fixing-broken-source-history)
+* [`dr` repository structure](dr-repository-structure) _WIP_
+* [Fixing broken source history](fixing-broken-source-history) _WIP_
 * [How to contribute?](How-to-contribute)
 
 ![Example of using dr](http://linuxwell.com/assets/images/posts/tco-example.png)
